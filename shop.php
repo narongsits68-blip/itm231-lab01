@@ -4,7 +4,7 @@
     $shopname = "ITM coffee shop";
     $now = date("d-m-Y H:i");
     $freatures = "อเมริกาโน";
-    $price = 60 บาท;
+    $price = 60 ;
 
 ?>
 <!DOCTYPE html>
