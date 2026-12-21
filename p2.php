@@ -9,15 +9,15 @@ $latteQty     = 3;
 $lattePrice   = 55.0;
 $croissantQty = 2;
 $croissantPrice = 65.0;
-
+echo "<hr/>";
 $subtotal = $lattePrice * $latteQty + $croissantPrice * $croissantQty;
 $total    = $subtotal * 1.07;
 $vat      = $total - $subtotal;
-
-echo "ยอดรวม: $subtotal\n";
-echo "VAT 7%: $vat\n";
-echo "ยอดสุทธิ: $total\n";
-
+echo "<hr/>";
+echo "<br/>ยอดรวม: " . number_format($subtotal, 2) . "บาท";
+echo "<br/>VAT 7%: " . number_format($vat, 2) . "บาท";
+echo "<br/>ยอดสุทธิ: " . number_format($total, 2) . "บาท";
+echo "<hr/>";
 // ค่าที่เก็บไว้จริงก่อนบันทึกลงฐานข้อมูล
 var_dump($vat, $total);
 
@@ -30,3 +30,5 @@ echo "ราคาก่อนภาษี: $before\n";
 echo "ภาษี: $tagVat\n";
 
 // TODO: แต้มสะสม 1 แต้มต่อทุก 25 บาทเต็มของยอดก่อน VAT ด้วย intdiv()
+$points = intdiv((int) $before, 25);
+echo "แต้มสะสม: $points\n";
